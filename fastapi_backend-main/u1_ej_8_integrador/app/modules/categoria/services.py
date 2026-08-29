@@ -2,8 +2,8 @@ from typing import List, Optional
 from .schemas import CategoriaCreate, CategoriaRead, CategoriaUpdate
 
 db_categorias: List[CategoriaRead] = [
-    CategoriaRead(id=1, codigo="MUE-01", descripcion="Muebles de Oficina", activo=True),
-    CategoriaRead(id=2, codigo="ELE-02", descripcion="Electrónica", activo=True),
+    CategoriaRead(id=1, codigo="DEP-01", descripcion="Deportes", activo=True),
+    CategoriaRead(id=2, codigo="SUP-02", descripcion="Suplementos", activo=True),
 ]
 id_counter = 3
 
